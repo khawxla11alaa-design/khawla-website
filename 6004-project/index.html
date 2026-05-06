@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <!-- SEO meta description -->
+
+    <meta name="description" content="FitZone Gym helps you improve your strength and health with professional trainers.">
+    <link rel="stylesheet" href="style.css">
+    <title>FitZone Gym</title>
+
+    <!-- Favicon -->
+        <link rel="icon" type="image/png" href="media/img/favicon.png">
+
+    </head>
+    <body>
+
+    <!-- Header Section -->
+     <header>
+
+        <a href="#" class="logo">FitZone<span> Gym</span></a>
+
+        <ul class="navbar">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#prices">Prices</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="top-btn">
+            <a href="#" class="nav-btn">Join Us</a>
+
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-content">
+
+            <h1>Keep Your</h1>
+            <h3>Body Fit & Strong</h3>
+            
+            <p>In here we will help you achieve your fitness goals and build a stronger, healthier body.</p>
+            
+
+            </div>
+            
+            <div class="home-img">
+                <img src="media/img/home.jpg" alt='gym equipments Image'>
+
+            </div>
+
+            <details>
+            <summary>View Gym Schedule</summary>
+            <p>Monday - Cardio</p>
+            <p>Tuesday - Strength</p>
+            <p>Wednesday - Yoga</p>
+            <p>Thursday - HIIT</p>
+            <p>Friday - Rest</p>
+            </details>
+            <br>
+            
+            <button onclick="toggleQuiz()">Take a Quiz!</button>
+
+            <section id="quiz" style="display:none;">
+            <h2>Fitness Quiz</h2>
+        <!-- Question 1 -->
+             <p>Which exercise builds leg strength?</p>  
+             <button onclick="checkAnswer('pushups', 1)">Push-ups</button>
+             <button onclick="checkAnswer('squats', 1)">Squats</button>
+             <button onclick="checkAnswer('plank', 1)">Plank</button>
+             <p id="quizResult1"></p>
+
+        <!-- Question 2 -->
+            <p>Which nutrient is most important for muscle repair?</p>
+            <button onclick="checkAnswer('carbs', 2)">Carbohydrates</button>
+            <button onclick="checkAnswer('protein', 2)">Protein</button>
+            <button onclick="checkAnswer('fat', 2)">Fat</button>
+            <p id="quizResult2"></p>
+
+        <!-- Question 3 -->
+            <p>How many minutes of moderate exercise are recommended per week?</p>
+            <button onclick="checkAnswer('60', 3)">60 minutes</button>
+            <button onclick="checkAnswer('150', 3)">150 minutes</button>
+            <button onclick="checkAnswer('300', 3)">300 minutes</button>
+            <p id="quizResult3"></p>
+
+            </section>
+            <br>
+            <br>
+                <audio controls>
+                <source src="media/audio.mp4" type="audio/mpeg">
+                </audio>
+
+    </section>
+
+        <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="heading">Our <span>Services & Classes</span></h2>
+        <div class="services-container">
+            <div class="service-box">
+                <img src="media/img/Person trainer.jpg" alt="Personal Training">
+                <h3>Personal Training</h3>
+                <p>Get one-on-one training sessions with our certified trainers to achieve your fitness goals.</p>
+            </div>
+            <div class="service-box">
+                <img src="media/img/group.jpg" alt="Group Classes">
+                <h3>Group Classes</h3>
+                <p>Join our energetic group classes including yoga, Zumba, and HIIT for a fun workout experience.</p>
+            </div>
+        
+            <div class="service-box">
+                <img src="media/img/boxing2.jpg" alt="Strength Training">
+                <h3>Boxing</h3>
+                <p>Improve your boxing skills and overall fitness with our expert-led boxing classes.</p>
+            </div>
+             <div class="service-box">
+                <img src="media/img/cardio.jpg" alt="Strength Training">
+                <h3>Cardio Workouts</h3>
+                <p>Improve your cardiovascular health and endurance with our high-energy cardio sessions.</p>
+            </div>
+             <div class="service-box">
+                <img src="media/img/crossfit.jpg" alt="Strength Training">
+                <h3>HIIT Training</h3>
+                <p>Get the most out of your workout with our high-intensity interval training sessions.</p>
+            </div>
+            
+            <div class="progress-section">
+                <p>Average Member Progress</p>
+                <progress value="70" max="100"></progress>
+            </div>
+
+        </div>
+        
+        <h2>Workout Demo</h2>
+
+    <video controls width="400">
+    <source src="media/video.mp4" type="video/mp4">
+    </video>
+
+      
+    </section>
+
+
+    <!-- About Section -->
+  <section class="about" id="about">
+    <h2 class="heading">About <span>Us</span></h2>
+    <div class="about-content">
+        <div class="about-img">
+            <img src="media/img/again gym 2.jpg" alt="Gym Image"> 
+        </div>
+        <div class="about-text">
+            <h3>Why Choose Us?</h3>
+            <p>
+                FitZone Gym is a modern fitness center that helps people improve their strength, health, and confidence. Our professional trainers and advanced equipment make workouts effective and enjoyable.
+            </p>
+            <ul class="features">
+                <li>Modern equipment</li>
+                <li>Experienced trainers</li>
+                <li>Personalized workout plans</li>
+            </ul>
+        </div>
+
+    </div>
+    </section>
+
+
+    <!-- Prices Section -->
+  <section class="prices" id="prices">
+    <h2 class="heading">Our Plans</h2>
+    <div class="plans-content"></div>
+        <div class="plan">
+            <h3>Basic</h3>
+            <p class="price">$80 <span>/month</span></p>
+            <ul>
+                <li>Smart Workout Plan</li>
+                <li>Access to Gym Equipment</li>
+            </ul>
+
+        </div>
+
+        <div class="plan">
+            <h3>Pro</h3>
+            <p class="price">$120 <span>/month</span></p>
+            <ul>
+   <li>Pro Gyms</li>
+   <li>Smart Workout Plan</li>
+   <li>Access to Gym Equipment</li>
+</ul>
+
+</div>
+<div class="plan">
+    <h3>Premium</h3>
+    <p class="price">$170 <span>/month</span></p>
+    <ul>
+        <li>Classes & Personal Training</li>
+        <li>Pro Gyms</li>
+        <li>Smart Workout Plan</li>
+        <li>Access to Gym Equipment</li>
+    </ul>
+</div>
+
+<h2 class="heading">Our <span>Trainers</span></h2>
+
+<div class="trainers">
+    <p>William M.</p>
+    <p>John D.</p>
+    <p>Mike R.</p>
+</div>
+</section>
+
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+            <h2 class="heading">Join <span>The Gym</span></h2>
+
+            <form id="gymForm" class="join-form"></form>
+            
+            <label for="name">Name</label>
+            <input type="text" id="name">
+            <p id="nameError"></p>
+
+            <label for="email">Email</label>
+            <input type="text" id="email">
+
+    <button type="submit">Submit</button>
+
+    </form>
+          <br>      
+    <form action="#" method="post" class="contact-form">
+
+    <p>Have questions or want to learn more about our fitness programs? Write it below and we'll get back to you as soon as possible.</p>
+            
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+        <p><strong>Phone:</strong> +123 456 789</p>
+        <p><strong>Email:</strong> fitzonegym@gmail.com</p>
+    </div>
+
+        </section>
+
+
+    <!-- Footer Section -->
+
+    <footer class="footer">
+        <div class="Social">
+            <a href="#"><i class="bx bxl-facebook"></i></a>
+            <a href="#"><i class="bx bxl-twitter"></i></a>
+            <a href="#"><i class="bx bxl-instagram"></i></a>
+        </div>
+
+        <p>&copy; 2026 FitZone Gym. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    </body>
+</html>
